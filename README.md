@@ -1,4 +1,4 @@
-# Galeri Sekolah
+# Galeri Sekolah Kinan
 
 Website dokumentasi foto dan video kegiatan sekolah. Dibangun dengan **Laravel 13**, **Inertia.js 3**, **Vue 3**, **TypeScript**, dan **Tailwind CSS 4**.
 

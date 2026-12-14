@@ -69,7 +69,7 @@ function isActive(item: (typeof navItems)[number]): boolean {
                         <span
                             class="hidden text-[11px] tracking-wide text-muted-foreground uppercase sm:block"
                         >
-                            Galeri Sekolah
+                            Galeri Sekolah Kinan
                         </span>
                     </span>
                 </Link>
